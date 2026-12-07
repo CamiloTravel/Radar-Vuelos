@@ -1,19 +1,12 @@
 {
- "actualizado": "2026-12-07T02:15:12+00:00",
+ "actualizado": "2026-12-07T05:05:22+00:00",
  "rutas": {
   "BER": {
    "nombre": "Berlín",
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 212.0,
-     "salida": "2027-05-21",
-     "regreso": "2027-05-24",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDUtMjFgyQRqBRIDTUFEcgUSA0JFUhodEgoyMDI3LTA1LTI0YMkEagUSA0JFUnIFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "MUC": {
@@ -21,14 +14,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 211.0,
-     "salida": "2027-06-02",
-     "regreso": "2027-06-06",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDYtMDJg4ANqBRIDTUFEcgUSA01VQxodEgoyMDI3LTA2LTA2YOADagUSA01VQ3IFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "BCN": {
@@ -36,9 +22,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "IBZ": {
@@ -46,14 +30,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": {
-     "precio": 60.0,
-     "salida": "2027-01-16",
-     "regreso": "2027-01-20",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDEtMTZg4QFqBRIDTUFEcgUSA0lCWhodEgoyMDI3LTAxLTIwYOEBagUSA0lCWnIFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    },
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "AMS": {
@@ -61,14 +38,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 284.0,
-     "salida": "2027-04-19",
-     "regreso": "2027-04-22",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDQtMTlg4ANqBRIDTUFEcgUSA0FNUxodEgoyMDI3LTA0LTIyYOADagUSA0FNU3IFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "LIS": {
@@ -76,9 +46,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "ROM": {
@@ -86,14 +54,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 72.0,
-     "salida": "2027-04-17",
-     "regreso": "2027-04-20",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDQtMTdg0QNqBRIDTUFEcgUSA0ZDTxodEgoyMDI3LTA0LTIwYNEDagUSA0ZDT3IFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "BOG": {
@@ -101,14 +62,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 1057.0,
-     "salida": "2027-06-11",
-     "regreso": "2027-06-28",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDYtMTFggApqBRIDTUFEcgUSA0JPRxodEgoyMDI3LTA2LTI4YIAKagUSA0JPR3IFEgNNQURCAQFIAWoEEAEYAYgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "MIA": {
@@ -116,14 +70,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 737.0,
-     "salida": "2027-06-14",
-     "regreso": "2027-06-29",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDYtMTRgzAhqBRIDTUFEcgUSA01JQRodEgoyMDI3LTA2LTI5YMwIagUSA01JQXIFEgNNQURCAQFIAWoEEAEYAYgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "MEX": {
@@ -131,14 +78,7 @@
    "prioridad": "alta",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 740.0,
-     "salida": "2027-05-02",
-     "regreso": "2027-05-26",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDUtMDJgoAtqBRIDTUFEcgUSA01FWBodEgoyMDI3LTA1LTI2YKALagUSA01FWHIFEgNNQURCAQFIAWoEEAEYAYgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "NYC": {
@@ -146,14 +86,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 520.0,
-     "salida": "2027-05-29",
-     "regreso": "2027-06-20",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDUtMjlg6AdqBRIDTUFEcgUSA0pGSxodEgoyMDI3LTA2LTIwYOgHagUSA0pGS3IFEgNNQURCAQFIAWoEEAEYAYgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "DUB": {
@@ -161,9 +94,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "BUD": {
@@ -171,14 +102,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 245.0,
-     "salida": "2027-04-17",
-     "regreso": "2027-04-22",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDQtMTdg2ARqBRIDTUFEcgUSA0JVRBodEgoyMDI3LTA0LTIyYNgEagUSA0JVRHIFEgNNQURCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "KRK": {
@@ -186,9 +110,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "SPU": {
@@ -196,9 +118,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "JMK": {
@@ -206,9 +126,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "BUH": {
@@ -216,9 +134,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": null
+    "corto": null
    }
   },
   "BER-MAD": {
@@ -226,14 +142,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 205.0,
-     "salida": "2027-04-18",
-     "regreso": "2027-04-27",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDQtMThgyQRqBRIDQkVScgUSA01BRBodEgoyMDI3LTA0LTI3YMkEagUSA01BRHIFEgNCRVJCAQFIAWoEEAEYAIgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   },
   "BOG-MAD": {
@@ -241,14 +150,7 @@
    "prioridad": "media",
    "ventanas": {
     "ultimo_minuto": null,
-    "corto": null,
-    "medio": null,
-    "largo": {
-     "precio": 1069.0,
-     "salida": "2027-05-05",
-     "regreso": "2027-05-19",
-     "url": "https://www.google.com/travel/flights/search?tfs=Gh0SCjIwMjctMDUtMDVggApqBRIDQk9HcgUSA01BRBodEgoyMDI3LTA1LTE5YIAKagUSA01BRHIFEgNCT0dCAQFIAWoEEAEYAYgBAZgBAQ==&hl=es&curr=EUR"
-    }
+    "corto": null
    }
   }
  },
@@ -279,9 +181,9 @@
   },
   "OPO": {
    "nombre": "Porto",
-   "precio": 41.0,
-   "salida": "2027-02-06",
-   "regreso": "2027-02-11"
+   "precio": 44.0,
+   "salida": "2026-12-12",
+   "regreso": "2026-12-21"
   },
   "BRS": {
    "nombre": "Bristol",
@@ -303,9 +205,9 @@
   },
   "LPA": {
    "nombre": "Las Palmas",
-   "precio": 50.0,
-   "salida": "2027-01-29",
-   "regreso": "2027-02-04"
+   "precio": 55.0,
+   "salida": "2026-12-15",
+   "regreso": "2026-12-18"
   },
   "AGP": {
    "nombre": "Malaga",
@@ -339,9 +241,9 @@
   },
   "MIL": {
    "nombre": "Milan",
-   "precio": 30.0,
-   "salida": "2027-01-25",
-   "regreso": "2027-02-01"
+   "precio": 38.0,
+   "salida": "2027-01-16",
+   "regreso": "2027-01-24"
   },
   "CPH": {
    "nombre": "Copenhagen",
@@ -351,21 +253,21 @@
   },
   "ALC": {
    "nombre": "Alicante",
-   "precio": 78.0,
-   "salida": "2027-06-08",
-   "regreso": "2027-06-17"
+   "precio": 99.0,
+   "salida": "2027-01-04",
+   "regreso": "2027-01-07"
   },
   "BRU": {
    "nombre": "Brussels",
-   "precio": 95.0,
-   "salida": "2027-06-15",
-   "regreso": "2027-06-19"
+   "precio": 109.0,
+   "salida": "2026-12-31",
+   "regreso": "2027-01-04"
   },
   "SPC": {
    "nombre": "Santa Cruz De La Palma",
-   "precio": 74.0,
-   "salida": "2027-05-05",
-   "regreso": "2027-05-10"
+   "precio": 110.0,
+   "salida": "2026-12-13",
+   "regreso": "2026-12-20"
   },
   "PAR": {
    "nombre": "Paris",
@@ -405,15 +307,15 @@
   },
   "NCE": {
    "nombre": "Nice",
-   "precio": 135.0,
-   "salida": "2027-02-07",
-   "regreso": "2027-02-16"
+   "precio": 159.0,
+   "salida": "2026-12-19",
+   "regreso": "2026-12-25"
   },
   "ATH": {
    "nombre": "Athens",
-   "precio": 146.0,
-   "salida": "2027-03-14",
-   "regreso": "2027-03-21"
+   "precio": 164.0,
+   "salida": "2026-12-25",
+   "regreso": "2026-12-30"
   },
   "ZAG": {
    "nombre": "Zagreb",
@@ -423,9 +325,9 @@
   },
   "BLQ": {
    "nombre": "Bologna",
-   "precio": 68.0,
-   "salida": "2027-02-06",
-   "regreso": "2027-02-13"
+   "precio": 156.0,
+   "salida": "2027-01-09",
+   "regreso": "2027-01-13"
   },
   "PSA": {
    "nombre": "Pisa",
@@ -435,9 +337,9 @@
   },
   "IST": {
    "nombre": "Istanbul",
-   "precio": 152.0,
-   "salida": "2027-02-20",
-   "regreso": "2027-02-27"
+   "precio": 160.0,
+   "salida": "2027-01-06",
+   "regreso": "2027-01-12"
   },
   "POZ": {
    "nombre": "Poznan",
@@ -465,39 +367,39 @@
   },
   "AYT": {
    "nombre": "Antalya",
-   "precio": 238.0,
-   "salida": "2027-04-11",
-   "regreso": "2027-04-17"
+   "precio": 243.0,
+   "salida": "2027-01-19",
+   "regreso": "2027-01-28"
   },
   "FNC": {
    "nombre": "Funchal",
-   "precio": 118.0,
-   "salida": "2027-02-15",
-   "regreso": "2027-02-21"
+   "precio": 184.0,
+   "salida": "2027-01-17",
+   "regreso": "2027-01-26"
   },
   "PUJ": {
    "nombre": "Punta Cana",
-   "precio": 632.0,
-   "salida": "2027-04-08",
-   "regreso": "2027-04-20"
+   "precio": 728.0,
+   "salida": "2027-01-05",
+   "regreso": "2027-01-19"
   },
   "CUN": {
    "nombre": "Cancun",
-   "precio": 583.0,
-   "salida": "2027-02-22",
-   "regreso": "2027-03-08"
+   "precio": 722.0,
+   "salida": "2027-01-21",
+   "regreso": "2027-02-04"
   },
   "SJO": {
    "nombre": "San Jose",
-   "precio": 495.0,
-   "salida": "2027-02-21",
-   "regreso": "2027-03-14"
+   "precio": 705.0,
+   "salida": "2027-01-11",
+   "regreso": "2027-01-27"
   },
   "PTY": {
    "nombre": "Panama City",
-   "precio": 632.0,
-   "salida": "2027-01-24",
-   "regreso": "2027-02-07"
+   "precio": 1235.0,
+   "salida": "2026-12-17",
+   "regreso": "2027-01-07"
   },
   "VER": {
    "nombre": "Veracruz",
@@ -513,33 +415,33 @@
   },
   "MDE": {
    "nombre": "Medellin",
-   "precio": 854.0,
-   "salida": "2027-02-24",
-   "regreso": "2027-03-12"
+   "precio": 1293.0,
+   "salida": "2026-12-13",
+   "regreso": "2026-12-27"
   },
   "LIM": {
    "nombre": "Lima",
-   "precio": 633.0,
-   "salida": "2027-04-14",
-   "regreso": "2027-04-28"
+   "precio": 1340.0,
+   "salida": "2026-12-09",
+   "regreso": "2026-12-24"
   },
   "SCL": {
    "nombre": "Santiago",
-   "precio": 747.0,
-   "salida": "2027-02-02",
-   "regreso": "2027-02-15"
+   "precio": 1413.0,
+   "salida": "2026-12-28",
+   "regreso": "2027-01-15"
   },
   "BUE": {
    "nombre": "Buenos Aires",
-   "precio": 851.0,
-   "salida": "2027-01-25",
-   "regreso": "2027-02-06"
+   "precio": 1123.0,
+   "salida": "2027-01-11",
+   "regreso": "2027-01-26"
   },
   "HAV": {
    "nombre": "Havana",
-   "precio": 901.0,
-   "salida": "2027-03-24",
-   "regreso": "2027-04-07"
+   "precio": 1550.0,
+   "salida": "2026-12-09",
+   "regreso": "2026-12-31"
   },
   "BHZ": {
    "nombre": "Belo Horizonte",
@@ -549,15 +451,9 @@
   },
   "RIO": {
    "nombre": "Rio de Janeiro",
-   "precio": 851.0,
-   "salida": "2027-05-17",
-   "regreso": "2027-06-07"
-  },
-  "MAN": {
-   "nombre": "Manchester",
-   "precio": 41.0,
-   "salida": "2027-01-23",
-   "regreso": "2027-01-29"
+   "precio": 1745.0,
+   "salida": "2026-12-18",
+   "regreso": "2027-01-02"
   },
   "SCQ": {
    "nombre": "Santiago De Compostela",
@@ -565,23 +461,17 @@
    "salida": "2027-01-09",
    "regreso": "2027-01-14"
   },
-  "BIO": {
-   "nombre": "Bilbao",
-   "precio": 63.0,
-   "salida": "2027-03-15",
-   "regreso": "2027-03-19"
+  "MAN": {
+   "nombre": "Manchester",
+   "precio": 51.0,
+   "salida": "2027-01-15",
+   "regreso": "2027-01-22"
   },
   "NAP": {
    "nombre": "Naples",
    "precio": 75.0,
    "salida": "2027-01-11",
    "regreso": "2027-01-15"
-  },
-  "TLS": {
-   "nombre": "Toulouse",
-   "precio": 69.0,
-   "salida": "2027-06-01",
-   "regreso": "2027-06-04"
   },
   "EIN": {
    "nombre": "Eindhoven",
@@ -597,39 +487,21 @@
   },
   "STO": {
    "nombre": "Stockholm",
-   "precio": 102.0,
-   "salida": "2027-02-25",
-   "regreso": "2027-03-01"
+   "precio": 111.0,
+   "salida": "2027-01-19",
+   "regreso": "2027-01-24"
   },
   "VIE": {
    "nombre": "Vienna",
-   "precio": 92.0,
-   "salida": "2027-03-02",
-   "regreso": "2027-03-07"
+   "precio": 112.0,
+   "salida": "2027-01-18",
+   "regreso": "2027-01-25"
   },
   "GVA": {
    "nombre": "Geneva",
-   "precio": 107.0,
-   "salida": "2027-02-27",
-   "regreso": "2027-03-06"
-  },
-  "LCA": {
-   "nombre": "Larnaca",
-   "precio": 127.0,
-   "salida": "2027-01-22",
-   "regreso": "2027-01-30"
-  },
-  "LEU": {
-   "nombre": "Seo de Urgel",
-   "precio": 141.0,
-   "salida": "2027-01-29",
-   "regreso": "2027-02-05"
-  },
-  "BGO": {
-   "nombre": "Bergen",
-   "precio": 174.0,
-   "salida": "2027-01-28",
-   "regreso": "2027-02-06"
+   "precio": 126.0,
+   "salida": "2027-01-06",
+   "regreso": "2027-01-11"
   },
   "LYS": {
    "nombre": "Lyon",
@@ -645,9 +517,9 @@
   },
   "RIX": {
    "nombre": "Riga",
-   "precio": 168.0,
-   "salida": "2027-02-12",
-   "regreso": "2027-02-20"
+   "precio": 210.0,
+   "salida": "2027-01-14",
+   "regreso": "2027-01-21"
   },
   "RHO": {
    "nombre": "Rhodes",
@@ -663,27 +535,15 @@
   },
   "CCS": {
    "nombre": "Caracas",
-   "precio": 620.0,
-   "salida": "2027-02-15",
-   "regreso": "2027-03-03"
+   "precio": 714.0,
+   "salida": "2027-01-21",
+   "regreso": "2027-02-13"
   },
   "UIO": {
    "nombre": "Quito",
    "precio": 783.0,
    "salida": "2027-01-15",
    "regreso": "2027-02-07"
-  },
-  "SDQ": {
-   "nombre": "Santo Domingo",
-   "precio": 659.0,
-   "salida": "2027-02-11",
-   "regreso": "2027-02-25"
-  },
-  "GYE": {
-   "nombre": "Guayaquil",
-   "precio": 854.0,
-   "salida": "2027-01-28",
-   "regreso": "2027-02-13"
   },
   "GUA": {
    "nombre": "Guatemala City",
@@ -699,9 +559,9 @@
   },
   "SAO": {
    "nombre": "Sao Paulo",
-   "precio": 606.0,
-   "salida": "2027-03-04",
-   "regreso": "2027-03-25"
+   "precio": 988.0,
+   "salida": "2027-01-08",
+   "regreso": "2027-01-28"
   },
   "ASU": {
    "nombre": "Asuncion",
@@ -720,216 +580,12 @@
    "precio": 1512.0,
    "salida": "2027-01-04",
    "regreso": "2027-01-18"
-  },
-  "OVD": {
-   "nombre": "Asturias",
-   "precio": 37.0,
-   "salida": "2027-02-14",
-   "regreso": "2027-02-21"
-  },
-  "XRY": {
-   "nombre": "Jerez de la Frontera",
-   "precio": 59.0,
-   "salida": "2027-02-22",
-   "regreso": "2027-02-25"
-  },
-  "CRA": {
-   "nombre": "Craiova",
-   "precio": 88.0,
-   "salida": "2027-02-15",
-   "regreso": "2027-02-22"
-  },
-  "TRS": {
-   "nombre": "Trieste",
-   "precio": 116.0,
-   "salida": "2027-02-21",
-   "regreso": "2027-02-28"
-  },
-  "SXB": {
-   "nombre": "Strasbourg",
-   "precio": 138.0,
-   "salida": "2027-02-21",
-   "regreso": "2027-02-24"
-  },
-  "SRZ": {
-   "nombre": "Santa Cruz",
-   "precio": 657.0,
-   "salida": "2027-02-22",
-   "regreso": "2027-03-10"
-  },
-  "MAR": {
-   "nombre": "Maracaibo",
-   "precio": 780.0,
-   "salida": "2027-02-07",
-   "regreso": "2027-03-02"
-  },
-  "COR": {
-   "nombre": "Cordoba",
-   "precio": 953.0,
-   "salida": "2027-03-15",
-   "regreso": "2027-03-30"
-  },
-  "TIA": {
-   "nombre": "Tirana",
-   "precio": 92.0,
-   "salida": "2027-03-17",
-   "regreso": "2027-03-21"
-  },
-  "ZRH": {
-   "nombre": "Zurich",
-   "precio": 115.0,
-   "salida": "2027-03-16",
-   "regreso": "2027-03-20"
-  },
-  "BDS": {
-   "nombre": "Brindisi",
-   "precio": 119.0,
-   "salida": "2027-03-01",
-   "regreso": "2027-03-04"
-  },
-  "EDI": {
-   "nombre": "Edinburgh",
-   "precio": 125.0,
-   "salida": "2027-03-25",
-   "regreso": "2027-03-30"
-  },
-  "OSL": {
-   "nombre": "Oslo",
-   "precio": 165.0,
-   "salida": "2027-03-22",
-   "regreso": "2027-03-28"
-  },
-  "PDL": {
-   "nombre": "Ponta Delgada",
-   "precio": 174.0,
-   "salida": "2027-03-05",
-   "regreso": "2027-03-09"
-  },
-  "FOR": {
-   "nombre": "Fortaleza",
-   "precio": 547.0,
-   "salida": "2027-03-19",
-   "regreso": "2027-04-05"
-  },
-  "CLO": {
-   "nombre": "Cali",
-   "precio": 875.0,
-   "salida": "2027-03-31",
-   "regreso": "2027-04-22"
-  },
-  "MRS": {
-   "nombre": "Marseille",
-   "precio": 108.0,
-   "salida": "2027-04-17",
-   "regreso": "2027-04-24"
-  },
-  "FLR": {
-   "nombre": "Florence",
-   "precio": 136.0,
-   "salida": "2027-04-10",
-   "regreso": "2027-04-13"
-  },
-  "TOS": {
-   "nombre": "Tromso",
-   "precio": 165.0,
-   "salida": "2027-04-08",
-   "regreso": "2027-04-15"
-  },
-  "DBV": {
-   "nombre": "Dubrovnik",
-   "precio": 176.0,
-   "salida": "2027-04-17",
-   "regreso": "2027-04-21"
-  },
-  "GZP": {
-   "nombre": "Alanya",
-   "precio": 312.0,
-   "salida": "2027-04-12",
-   "regreso": "2027-04-19"
-  },
-  "FLW": {
-   "nombre": "Flores Island (Azores)",
-   "precio": 368.0,
-   "salida": "2027-04-13",
-   "regreso": "2027-04-17"
-  },
-  "MGF": {
-   "nombre": "Maringa",
-   "precio": 919.0,
-   "salida": "2027-04-13",
-   "regreso": "2027-05-07"
-  },
-  "GDL": {
-   "nombre": "Guadalajara",
-   "precio": 926.0,
-   "salida": "2027-04-29",
-   "regreso": "2027-05-21"
-  },
-  "FUE": {
-   "nombre": "Puerto del Rosario",
-   "precio": 104.0,
-   "salida": "2027-05-27",
-   "regreso": "2027-05-31"
-  },
-  "CFU": {
-   "nombre": "Kerkyra",
-   "precio": 162.0,
-   "salida": "2027-05-13",
-   "regreso": "2027-05-16"
-  },
-  "KUN": {
-   "nombre": "Kaunas",
-   "precio": 164.0,
-   "salida": "2027-05-05",
-   "regreso": "2027-05-12"
-  },
-  "TER": {
-   "nombre": "Terceira",
-   "precio": 203.0,
-   "salida": "2027-05-24",
-   "regreso": "2027-05-31"
-  },
-  "TLL": {
-   "nombre": "Tallinn",
-   "precio": 208.0,
-   "salida": "2027-05-27",
-   "regreso": "2027-05-30"
-  },
-  "LPL": {
-   "nombre": "Liverpool",
-   "precio": 220.0,
-   "salida": "2027-05-08",
-   "regreso": "2027-05-16"
-  },
-  "CGN": {
-   "nombre": "Cologne",
-   "precio": 256.0,
-   "salida": "2027-05-01",
-   "regreso": "2027-05-04"
-  },
-  "PNL": {
-   "nombre": "Pantelleria",
-   "precio": 292.0,
-   "salida": "2027-06-07",
-   "regreso": "2027-06-11"
-  },
-  "REK": {
-   "nombre": "Reykjavik",
-   "precio": 360.0,
-   "salida": "2027-06-16",
-   "regreso": "2027-06-23"
-  },
-  "PFO": {
-   "nombre": "Paphos",
-   "precio": 404.0,
-   "salida": "2027-06-12",
-   "regreso": "2027-06-15"
   }
  },
  "calendario": {
   "BER": {
    "ultimo_minuto": {
-    "precio": 181.0,
+    "precio": 174.0,
     "salida": "2026-12-12",
     "regreso": "2026-12-15"
    },
@@ -939,50 +595,50 @@
     "regreso": "2027-01-16"
    },
    "medio": {
-    "precio": 104.0,
-    "salida": "2027-01-23",
-    "regreso": "2027-01-28"
+    "precio": 100.0,
+    "salida": "2027-02-20",
+    "regreso": "2027-02-25"
+   },
+   "largo": {
+    "precio": 125.0,
+    "salida": "2027-06-12",
+    "regreso": "2027-06-15"
    }
   },
   "MUC": {
    "ultimo_minuto": {
     "precio": 197.0,
-    "salida": "2026-12-11",
+    "salida": "2026-12-10",
     "regreso": "2026-12-14"
    },
    "corto": {
     "precio": 167.0,
-    "salida": "2027-01-18",
+    "salida": "2027-01-17",
     "regreso": "2027-01-24"
-   },
-   "medio": {
-    "precio": 167.0,
-    "salida": "2027-01-23",
-    "regreso": "2027-01-26"
    }
   },
   "BCN": {
    "ultimo_minuto": {
-    "precio": 92.0,
-    "salida": "2026-12-08",
+    "precio": 84.0,
+    "salida": "2026-12-13",
     "regreso": "2026-12-16"
    },
    "corto": {
     "precio": 72.0,
-    "salida": "2026-12-31",
+    "salida": "2026-12-29",
     "regreso": "2027-01-05"
-   },
-   "medio": {
-    "precio": 76.0,
-    "salida": "2027-04-07",
-    "regreso": "2027-04-10"
    }
   },
   "IBZ": {
-   "medio": {
-    "precio": 42.0,
-    "salida": "2027-02-10",
-    "regreso": "2027-02-17"
+   "ultimo_minuto": {
+    "precio": 38.0,
+    "salida": "2026-12-12",
+    "regreso": "2026-12-15"
+   },
+   "corto": {
+    "precio": 38.0,
+    "salida": "2027-01-11",
+    "regreso": "2027-01-20"
    }
   },
   "AMS": {
@@ -994,53 +650,38 @@
    "corto": {
     "precio": 147.0,
     "salida": "2027-01-13",
-    "regreso": "2027-01-16"
-   },
-   "medio": {
-    "precio": 147.0,
-    "salida": "2027-01-23",
-    "regreso": "2027-01-26"
+    "regreso": "2027-01-18"
    }
   },
   "LIS": {
    "ultimo_minuto": {
-    "precio": 60.0,
-    "salida": "2026-12-12",
-    "regreso": "2026-12-19"
+    "precio": 54.0,
+    "salida": "2026-12-14",
+    "regreso": "2026-12-21"
    },
    "corto": {
-    "precio": 60.0,
-    "salida": "2026-12-31",
-    "regreso": "2027-01-07"
-   },
-   "medio": {
-    "precio": 48.0,
-    "salida": "2027-02-24",
-    "regreso": "2027-02-27"
+    "precio": 52.0,
+    "salida": "2027-01-11",
+    "regreso": "2027-01-17"
    }
   },
   "ROM": {
    "ultimo_minuto": {
-    "precio": 57.0,
+    "precio": 61.0,
     "salida": "2026-12-16",
-    "regreso": "2026-12-22"
+    "regreso": "2026-12-21"
    },
    "corto": {
     "precio": 46.0,
     "salida": "2027-01-16",
     "regreso": "2027-01-24"
-   },
-   "medio": {
-    "precio": 50.0,
-    "salida": "2027-03-03",
-    "regreso": "2027-03-10"
    }
   },
   "BOG": {
    "ultimo_minuto": {
     "precio": 944.0,
-    "salida": "2026-12-08",
-    "regreso": "2026-12-31"
+    "salida": "2026-12-10",
+    "regreso": "2026-12-23"
    },
    "corto": {
     "precio": 693.0,
@@ -1051,23 +692,23 @@
     "precio": 693.0,
     "salida": "2027-01-28",
     "regreso": "2027-02-09"
+   },
+   "largo": {
+    "precio": 693.0,
+    "salida": "2027-04-22",
+    "regreso": "2027-05-05"
    }
   },
   "MIA": {
    "ultimo_minuto": {
     "precio": 551.0,
-    "salida": "2026-12-16",
+    "salida": "2026-12-15",
     "regreso": "2026-12-28"
    },
    "corto": {
     "precio": 477.0,
     "salida": "2027-01-13",
-    "regreso": "2027-01-25"
-   },
-   "medio": {
-    "precio": 477.0,
-    "salida": "2027-01-22",
-    "regreso": "2027-02-03"
+    "regreso": "2027-01-26"
    }
   },
   "MEX": {
@@ -1079,11 +720,6 @@
    "corto": {
     "precio": 606.0,
     "salida": "2027-01-18",
-    "regreso": "2027-02-01"
-   },
-   "medio": {
-    "precio": 606.0,
-    "salida": "2027-01-22",
     "regreso": "2027-02-05"
    }
   },
@@ -1096,148 +732,123 @@
    "corto": {
     "precio": 360.0,
     "salida": "2027-01-13",
-    "regreso": "2027-01-31"
-   },
-   "medio": {
-    "precio": 360.0,
-    "salida": "2027-01-29",
-    "regreso": "2027-02-16"
+    "regreso": "2027-01-25"
    }
   },
   "DUB": {
    "ultimo_minuto": {
-    "precio": 116.0,
-    "salida": "2026-12-13",
+    "precio": 110.0,
+    "salida": "2026-12-15",
     "regreso": "2026-12-21"
    },
    "corto": {
-    "precio": 48.0,
+    "precio": 45.0,
     "salida": "2026-12-30",
-    "regreso": "2027-01-07"
-   },
-   "medio": {
-    "precio": 54.0,
-    "salida": "2027-01-27",
-    "regreso": "2027-02-04"
+    "regreso": "2027-01-08"
    }
   },
   "BUD": {
    "ultimo_minuto": {
-    "precio": 72.0,
-    "salida": "2026-12-15",
-    "regreso": "2026-12-22"
+    "precio": 103.0,
+    "salida": "2026-12-12",
+    "regreso": "2026-12-17"
    },
    "corto": {
-    "precio": 82.0,
-    "salida": "2027-01-14",
+    "precio": 79.0,
+    "salida": "2027-01-17",
     "regreso": "2027-01-22"
-   },
-   "medio": {
-    "precio": 59.0,
-    "salida": "2027-02-24",
-    "regreso": "2027-03-04"
    }
   },
   "KRK": {
    "ultimo_minuto": {
-    "precio": 92.0,
-    "salida": "2026-12-09",
+    "precio": 79.0,
+    "salida": "2026-12-10",
     "regreso": "2026-12-17"
    },
    "corto": {
-    "precio": 110.0,
-    "salida": "2027-01-20",
+    "precio": 97.0,
+    "salida": "2027-01-19",
     "regreso": "2027-01-28"
-   },
-   "medio": {
-    "precio": 76.0,
-    "salida": "2027-02-24",
-    "regreso": "2027-03-04"
    }
   },
   "SPU": {
    "ultimo_minuto": {
-    "precio": 383.0,
-    "salida": "2026-12-17",
+    "precio": 353.0,
+    "salida": "2026-12-21",
     "regreso": "2026-12-24"
    },
    "corto": {
     "precio": 152.0,
-    "salida": "2027-01-09",
+    "salida": "2027-01-14",
     "regreso": "2027-01-17"
-   },
-   "medio": {
-    "precio": 152.0,
-    "salida": "2027-01-24",
-    "regreso": "2027-01-31"
    }
   },
   "JMK": {
    "ultimo_minuto": {
-    "precio": 296.0,
-    "salida": "2026-12-10",
-    "regreso": "2026-12-14"
+    "precio": 321.0,
+    "salida": "2026-12-12",
+    "regreso": "2026-12-21"
    },
    "corto": {
-    "precio": 251.0,
+    "precio": 238.0,
     "salida": "2027-01-15",
-    "regreso": "2027-01-22"
-   },
-   "medio": {
-    "precio": 270.0,
-    "salida": "2027-01-26",
-    "regreso": "2027-01-30"
+    "regreso": "2027-01-24"
    }
   },
   "BUH": {
    "ultimo_minuto": {
-    "precio": 111.0,
-    "salida": "2026-12-10",
-    "regreso": "2026-12-16"
+    "precio": 103.0,
+    "salida": "2026-12-14",
+    "regreso": "2026-12-17"
    },
    "corto": {
-    "precio": 70.0,
-    "salida": "2027-01-16",
-    "regreso": "2027-01-22"
-   },
-   "medio": {
-    "precio": 77.0,
-    "salida": "2027-01-29",
-    "regreso": "2027-02-04"
+    "precio": 60.0,
+    "salida": "2027-01-15",
+    "regreso": "2027-01-18"
    }
   },
   "BER-MAD": {
    "ultimo_minuto": {
-    "precio": 180.0,
-    "salida": "2026-12-10",
-    "regreso": "2026-12-17"
+    "precio": 161.0,
+    "salida": "2026-12-09",
+    "regreso": "2026-12-12"
    },
    "corto": {
-    "precio": 64.0,
+    "precio": 67.0,
     "salida": "2027-01-16",
-    "regreso": "2027-01-23"
+    "regreso": "2027-01-19"
    },
    "medio": {
     "precio": 77.0,
     "salida": "2027-02-20",
     "regreso": "2027-02-27"
+   },
+   "largo": {
+    "precio": 126.0,
+    "salida": "2027-06-15",
+    "regreso": "2027-06-19"
    }
   },
   "BOG-MAD": {
    "ultimo_minuto": {
-    "precio": 1092.0,
+    "precio": 1093.0,
     "salida": "2026-12-09",
     "regreso": "2026-12-27"
    },
    "corto": {
-    "precio": 799.0,
+    "precio": 807.0,
     "salida": "2027-01-21",
-    "regreso": "2027-02-13"
+    "regreso": "2027-02-14"
    },
    "medio": {
-    "precio": 711.0,
-    "salida": "2027-01-26",
+    "precio": 712.0,
+    "salida": "2027-01-27",
     "regreso": "2027-02-09"
+   },
+   "largo": {
+    "precio": 712.0,
+    "salida": "2027-04-29",
+    "regreso": "2027-05-11"
    }
   }
  }
